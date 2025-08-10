@@ -1,5 +1,6 @@
-'use client'
+'use client';
 
+import React from 'react';
 import { useEffect, useState, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { FaBolt, FaUserCheck, FaMapMarkerAlt, FaHeart } from 'react-icons/fa';
@@ -7,40 +8,40 @@ import { FaBolt, FaUserCheck, FaMapMarkerAlt, FaHeart } from 'react-icons/fa';
 const StatsCard = () => {
     const stats = [
         {
-            value: 2500,
-            label: 'Interventions réalisées à Aix-en-Provence',
-            icon: <FaBolt className="text-3xl text-[#FFD600]" />,
+            value: 5000,
+            label: 'Interventions réalisées à Marseille',
+            icon: <FaBolt className="text-3xl text-[#FF8C00]" />,
             suffix: '+'
         },
         {
-            value: 99,
+            value: 97,
             label: 'Clients satisfaits dans la région PACA',
-            icon: <FaHeart className="text-3xl text-[#FFD600]" />,
+            icon: <FaHeart className="text-3xl text-[#FF8C00]" />,
             suffix: '%'
         },
         {
-            value: 15,
+            value: 20,
             label: "Années d'expérience comme électricien",
-            icon: <FaUserCheck className="text-3xl text-[#FFD600]" />,
+            icon: <FaUserCheck className="text-3xl text-[#FF8C00]" />,
             suffix: '+'
         },
         {
             value: 30,
-            label: 'Minutes de réactivité moyenne sur Aix',
-            icon: <FaMapMarkerAlt className="text-3xl text-[#FFD600]" />,
+            label: 'Minutes de réactivité moyenne sur Marseille',
+            icon: <FaMapMarkerAlt className="text-3xl text-[#FF8C00]" />,
             suffix: ''
         },
     ];
 
     return (
         <section
-            className='w-full py-16 bg-gradient-to-r from-[#0055AA] to-[#003366] text-white'
-            id="chiffres-electricien-aixenprovence"
-            aria-label="Statistiques de notre électricien à Aix-en-Provence"
+            className='w-full py-16 bg-gradient-to-r from-[#1D3557] to-[#0f2a44] text-white'
+            id="chiffres-electricien-marseille"
+            aria-label="Statistiques de notre électricien à Marseille"
         >
             <div className="max-w-6xl mx-auto px-4 text-center mb-12">
                 <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                    Notre impact à <span className="text-[#FFD600]">Aix-en-Provence</span>
+                    Notre impact à <span className="text-[#FF8C00]">Marseille</span>
                 </h2>
                 <p className="text-xl max-w-2xl mx-auto">
                     Des chiffres qui témoignent de notre expertise et de notre engagement dans la région
@@ -135,7 +136,7 @@ const StatItem = ({
             </div>
 
             <motion.div
-                className="text-5xl md:text-6xl font-bold text-[#FFD600] mb-2"
+                className="text-5xl md:text-6xl font-bold text-[#FF8C00] mb-2"
                 initial={{ opacity: 0 }}
                 animate={isVisible ? { opacity: 1 } : {}}
                 transition={{ duration: 0.5, delay: delay + 1 }}
@@ -148,7 +149,7 @@ const StatItem = ({
             </div>
 
             <motion.div
-                className="h-1 bg-[#FFD600] mt-4 rounded-full"
+                className="h-1 bg-[#FF8C00] mt-4 rounded-full"
                 initial={{ width: 0 }}
                 animate={isVisible ? { width: "100%" } : {}}
                 transition={{ duration: 1, delay: delay + 1.5 }}

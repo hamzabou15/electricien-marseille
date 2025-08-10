@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: "Contactez votre Électricien à Aix-en-Provence | Devis gratuit & Intervention rapide",
         description: "Intervention électrique 24h/24 et 7j/7 à Aix-en-Provence. Demandez votre devis gratuit dès maintenant.",
-        url: "https://electricienaixenprovence-sos.fr/contact",
+        url: "https://electricienmarseille-expert.fr/contact",
         siteName: "Electricien Aix-en-Provence Expert",
         locale: "fr_FR",
         type: "website",

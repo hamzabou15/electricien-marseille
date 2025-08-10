@@ -24,7 +24,7 @@ const AboutServices = () => {
         },
         {
             title: "Éclairage & Automatismes",
-            description: "Solutions d'éclairage moderne pour maisons et entreprises",
+            description: "Solutions d&apos;éclairage moderne pour maisons et entreprises",
             icon: <FaLightbulb className="text-white text-2xl" />
         }
     ];
@@ -33,7 +33,7 @@ const AboutServices = () => {
         <section
             className="py-16 bg-gray-50"
             id="services-electricien-aix"
-            aria-label="Nos services d'électricité à Aix-en-Provence"
+            aria-label="Nos services d&apos;électricité à Aix-en-Provence"
         >
             <div className="container mx-auto px-4">
                 <div className="text-center mb-12">
@@ -41,7 +41,7 @@ const AboutServices = () => {
                         Nos Services Électriques à <span className="text-[#FFD600]">Aix-en-Provence</span>
                     </h2>
                     <p className="text-xl max-w-3xl mx-auto">
-                        Des solutions complètes pour particuliers et professionnels sur Aix et sa région
+                        Des solutions complètes pour particuliers et professionnels sur Marseille
                     </p>
                 </div>
 

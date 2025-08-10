@@ -14,57 +14,44 @@ const About = () => {
     <section
       className="w-full py-16 bg-white"
       id="a-propos"
-      aria-label="Présentation de l'entreprise d'électricité à Aix-en-Provence"
+      aria-label="Présentation de l'entreprise d&apos;électricité à Marseille"
     >
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-16">
-          <span
-            className="inline-block px-4 py-2 bg-[#FFD600] text-[#0055AA] text-sm font-bold rounded-full mb-4"
-
-          >
+          <span className="inline-block px-4 py-2 bg-[#FF8C00] text-[#1D3557] text-sm font-bold rounded-full mb-4">
             NOTRE EXPERTISE
           </span>
-          <h2
-            className="text-3xl md:text-4xl font-bold text-[#0055AA] mb-6"
-
-          >
-            Votre électricien de confiance à <span className="text-[#FFD600]">Aix-en-Provence</span>
+          <h2 className="text-3xl md:text-4xl font-bold text-[#1D3557] mb-6">
+            Votre électricien de confiance à <span className="text-[#FF8C00]">Marseille</span>
           </h2>
-          <p
-            className="text-lg text-gray-700 max-w-3xl mx-auto"
-
-          >
-            Spécialiste en dépannage électrique et mise aux normes NF C 15-100
+          <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+            Spécialiste en dépannage électrique et mise aux normes NF C 15-100 dans le département des Bouches-du-Rhône.
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div
-
-          >
+          <div>
             <div className="relative rounded-xl overflow-hidden shadow-xl h-[500px]">
               <Image
-                src="/images/electricien-aixenprovence-equipe.webp"
-                alt="Équipe d'électriciens professionnels à Aix-en-Provence"
+                src="/images/electricien-marseille-equipe.webp"
+                alt="Équipe d&apos;électriciens professionnels à Marseille"
                 fill
                 className="object-cover"
               />
-              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#0055AA] to-transparent p-6 text-white">
-                <p className="font-bold">Intervention rapide sur Aix-en-Provence et sa région</p>
+              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#1D3557] to-transparent p-6 text-white">
+                <p className="font-bold">Intervention rapide sur Marseille et sa région</p>
               </div>
             </div>
           </div>
 
-          <div
-
-          >
+          <div>
             <div className="space-y-6">
-              <h3 className="text-2xl font-bold text-[#0055AA]">
-                Plus de 22 ans d&apos;expertise électrique à Aix-en-Provence
+              <h3 className="text-2xl font-bold text-[#1D3557]">
+                Plus de 22 ans d&apos;expérience électrique à Marseille
               </h3>
 
               <p className="text-gray-700 leading-relaxed">
-                Depuis plus d&apos;une décennie, notre équipe d&apos;électriciens certifiés intervient à Aix-en-Provence et dans toute la région PACA pour résoudre tous types de problèmes électriques :
+                Depuis plus d&apos;une décennie, notre équipe d&apos;électriciens certifiés intervient à Marseille et dans toute la région PACA pour résoudre tous types de problèmes électriques :
                 <span className="font-semibold"> pannes soudaines</span>,
                 <span className="font-semibold"> coupures générales ou partielles</span>,
                 <span className="font-semibold"> remplacement de tableaux électriques</span>, et
@@ -81,24 +68,23 @@ const About = () => {
                   <div
                     key={index}
                     className="flex items-start gap-3 p-4 bg-[#F5F8FF] rounded-lg"
-
                   >
-                    <div className="text-[#0055AA]">
+                    <div className="text-[#1D3557]">
                       {feature.icon}
                     </div>
                     <div>
-                      <h4 className="font-bold text-[#0055AA]">{feature.title}</h4>
+                      <h4 className="font-bold text-[#1D3557]">{feature.title}</h4>
                       <p className="text-sm text-gray-600">{feature.description}</p>
                     </div>
                   </div>
                 ))}
               </div>
 
-              <div className="mt-8 p-6 bg-gradient-to-r from-[#0055AA] to-[#003366] rounded-xl text-white">
+              <div className="mt-8 p-6 bg-gradient-to-r from-[#1D3557] to-[#0f2a44] rounded-xl text-white">
                 <div className="flex items-start gap-3">
-                  <FaCheck className="text-[#FFD600] mt-1 text-xl" />
+                  <FaCheck className="text-[#FF8C00] mt-1 text-xl" />
                   <p>
-                    <span className="font-bold">Ne laissez pas une panne électrique mettre votre sécurité en danger.</span> Contactez dès maintenant votre électricien expert à Aix-en-Provence pour un <span className="font-bold">devis gratuit</span> ou une <span className="font-bold">intervention rapide</span>.
+                    <span className="font-bold">Ne laissez pas une panne électrique mettre votre sécurité en danger.</span> Contactez dès maintenant votre électricien expert à Marseille pour un <span className="font-bold">devis gratuit</span> ou une <span className="font-bold">intervention rapide</span>.
                   </p>
                 </div>
               </div>

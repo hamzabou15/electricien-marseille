@@ -18,7 +18,7 @@ const Hero = () => {
                     Électricien d&apos;Urgence à <span className="text-[#FFD600]">Aix-en-Provence</span>
                 </h1>
                 <p className="text-xl text-white max-w-2xl mx-auto">
-                    Plus de 22 ans d&apos;expertise en dépannage électrique sur Aix et sa région
+                    Plus de 22 ans d&apos;expertise en dépannage électrique sur Marseille
                 </p>
 
                 <div className="mt-8 flex justify-center">

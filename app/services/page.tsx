@@ -4,74 +4,55 @@ import ListServices from '@/components/services/ListServices';
 import Presentation from '@/components/services/Presentation';
 import WhyUs from '@/components/services/WhyUs';
 import { Metadata } from 'next';
+import React from 'react';
 
 export const metadata: Metadata = {
-    title: "Électricien Aix-en-Provence | Services Urgence, Installation & Normes",
-    description: "Électricien certifié à Aix-en-Provence pour dépannages 24h/24, installations électriques et mise aux normes NF C15-100. Intervention rapide sur toute la région.",
-    keywords: [
-        "électricien aix en provence",
-        "dépannage électrique urgence",
-        "mise aux normes électrique",
-        "installation tableau électrique",
-        "réparation panne courant",
-        "électricien certifié",
-        "urgence électricité aix"
-    ],
-    openGraph: {
-        title: "Services Électriques à Aix-en-Provence | SOS Électricien",
-        description: "Dépannage, installation et mise aux normes par des électriciens certifiés sur Aix-en-Provence et sa région. Intervention en moins de 30 minutes.",
-        url: "https://electricienaixenprovence-sos.fr/services",
-        images: [{
-            url: "/images/og-services-electricien-aix.jpg",
-            width: 1200,
-            height: 630,
-            alt: "Services d'électricien à Aix-en-Provence",
-        }],
-    },
+  title: "Électricien Marseille - Services & Dépannage 24/7",
+  description: "Électricien certifié à Marseille : dépannage 24h/24, mise aux normes NF C15-100, installation et rénovation. Intervention rapide dans le cœur de Marseille et quartiers périphériques.",
+  keywords: [
+    "électricien Marseille",
+    "dépannage électrique Marseille",
+    "mise aux normes NF C15-100",
+    "installation électrique Marseille",
+    "électricien 24/7 Marseille"
+  ],
+  alternates: { canonical: "https://electricienmarseille-expert.fr/services" }
 };
 
-const ServicesPage = () => {
-    return (
-        <>
-            <SchemaLocalBusiness />
+export default function ServicesPage() {
+  return (
+    <>
+      <SchemaLocalBusiness />
 
-            <header>
-                <Hero />
-            </header>
+      <header>
+        <Hero />
+      </header>
 
-            <main className="flex flex-col items-center w-full">
-                <Presentation />
-                <ListServices />
-                <WhyUs />
+      <main className="w-full">
+        <Presentation />
+        <ListServices />
+        <WhyUs />
 
-                {/* Section CTA */}
-                <section className="w-full py-16 bg-gradient-to-r from-[#0055AA] to-[#003366] text-white">
-                    <div className="max-w-6xl mx-auto px-4 text-center">
-                        <h2 className="text-3xl font-bold mb-6">
-                            Besoin d&apos;un électricien à Aix-en-Provence ?
-                        </h2>
-                        <p className="text-xl max-w-2xl mx-auto mb-8">
-                            Notre équipe intervient 24h/24 pour dépannages urgents, installations et mises aux normes
-                        </p>
-                        <div className="flex flex-col sm:flex-row justify-center gap-4">
-                            <a
-                                href="/contact"
-                                className="bg-[#FFD600] hover:bg-[#FFC400] text-[#0055AA] font-bold py-3 px-8 rounded-lg text-lg"
-                            >
-                                Demander un devis
-                            </a>
-                            <a
-                                href="tel:+33756935200"
-                                className="bg-white/10 hover:bg-white/20 font-bold py-3 px-8 rounded-lg text-lg"
-                            >
-                                07 56 93 52 00
-                            </a>
-                        </div>
-                    </div>
-                </section>
-            </main>
-        </>
-    );
-};
-
-export default ServicesPage;
+        {/* CTA final */}
+        <section className="w-full py-16 bg-gradient-to-r from-[#1D3557] to-[#457B9D] text-white">
+          <div className="max-w-6xl mx-auto px-6 text-center">
+            <h2 className="text-3xl md:text-4xl font-extrabold mb-4">
+              Besoin d’un électricien à Marseille maintenant ?
+            </h2>
+            <p className="text-lg mb-8 max-w-3xl mx-auto text-white/90">
+              Intervention rapide 24/7, devis gratuit et déplacement non surtaxé. Appel immédiat pour assistance urgente.
+            </p>
+            <div className="flex flex-col sm:flex-row justify-center gap-4">
+              <a href="tel:+33756935200" className="inline-flex items-center justify-center bg-[#FF8C00] hover:bg-[#e67e22] text-[#1D3557] font-bold py-3 px-8 rounded-full shadow-lg">
+                07 56 93 52 00 — Appel non surtaxé
+              </a>
+              <a href="/contact" className="inline-flex items-center justify-center bg-white/10 hover:bg-white/20 text-white font-bold py-3 px-8 rounded-full border border-white/10">
+                Demander un devis gratuit
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}

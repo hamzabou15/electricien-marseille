@@ -39,7 +39,7 @@ const ContactForm = () => {
                     <div className="flex flex-col items-center">
                         <FaEnvelope className="text-[#FFD600] text-2xl mb-2" />
                         <p className="font-bold text-[#0055AA]">Email</p>
-                        <p className="text-gray-600">contact@electricienaixenprovence-sos.fr</p>
+                        <p className="text-gray-600">contact@electricienmarseille-expert.fr</p>
                     </div>
                     <div className="flex flex-col items-center">
                         <FaMapMarkerAlt className="text-[#FFD600] text-2xl mb-2" />

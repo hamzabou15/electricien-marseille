@@ -3,7 +3,6 @@ import Hero from "@/components/home/Hero";
 import About from "@/components/home/About";
 import About2 from "@/components/home/About2";
 import StatsCard from "@/components/home/StatsCard";
-// import Reviews from "@/components/home/Reviews";
 import SchemaLocalBusiness from "@/components/schema-local-business";
 import ServicesGrid from '@/components/home/ServiceGrid';
 import FAQ from '@/components/home/FAQ';
@@ -11,18 +10,18 @@ import ServicesCarousel from '@/components/home/ServicesCarousel';
 import Reviews from '@/components/home/reviews';
 
 export const metadata: Metadata = {
-  title: "Électricien d'urgence à Aix-en-Provence - Dépannage 24h/24",
-  description: "Électricien certifié à Aix-en-Provence pour dépannages, installations et mise aux normes NF C15-100. Intervention rapide 7j/7, devis gratuit. Urgence électrique 07 56 93 52 00.",
-  keywords: "électricien Aix-en-Provence, dépannage électrique, urgence électricité, électricien pas cher, mise aux normes électrique, tableau électrique, panne électrique",
+  title: "Électricien d'urgence à Marseille - Dépannage 24h/24",
+  description: "Électricien certifié à Marseille pour dépannages, installations et mise aux normes NF C15-100. Intervention rapide 7j/7, devis gratuit. Urgence électrique 07 56 93 52 00.",
+  keywords: "électricien Marseille, dépannage électrique, urgence électricité, électricien pas cher, mise aux normes électrique, tableau électrique, panne électrique",
   openGraph: {
-    title: "Électricien Urgence à Aix-en-Provence - SOS Dépannage 24/7",
-    description: "Électricien certifié intervenant en moins de 30 minutes sur Aix-en-Provence et ses environs",
-    url: "https://electricienaixenprovence-sos.fr",
+    title: "Électricien Urgence à Marseille - SOS Dépannage 24/7",
+    description: "Électricien certifié intervenant en moins de 30 minutes sur Marseille et ses environs",
+    url: "https://electricienmarseille-expert.fr",
     images: [{
       url: "/images/og-image.jpg",
       width: 1200,
       height: 630,
-      alt: "Électricien professionnel à Aix-en-Provence",
+      alt: "Électricien professionnel à Marseille",
     }],
   },
 };

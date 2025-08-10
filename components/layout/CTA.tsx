@@ -1,58 +1,51 @@
-import React from 'react';
-import { Button } from '../ui/button';
-import { MdLocalPhone } from 'react-icons/md';
-import { IoNewspaperOutline } from 'react-icons/io5';
-import Link from 'next/link';
+// components/layout/CTA.tsx
+"use client";
 
-const CTA = () => {
+import React from "react";
+import Link from "next/link";
+import { Button } from "../ui/button";
+import { MdLocalPhone } from "react-icons/md";
+import { IoNewspaperOutline } from "react-icons/io5";
+
+const CTA: React.FC = () => {
   return (
-    <div className="fixed bottom-16 right-8 flex flex-col items-end z-50 space-y-4 max-md:w-full max-md:lef-0 max-md:p-6 max-md:bottom-4 max-md:left-0">
-      {/* Bouton téléphone */}
+    <div className="fixed right-6 bottom-40 z-50 flex flex-col items-end gap-4 max-md:right-4 max-md:left-4 max-md:bottom-4">
+      {/* Téléphone flottant */}
       <Button
         asChild
-        variant="submit"
-        size="xlg"
-        className="group flex items-center overflow-hidden rounded-md shadow-md bg-gradient-to-r from-[#0055AA] to-[#FFD600] hover:from-[#004080] hover:to-[#e6c200] transition-all duration-300"
+        className="group flex items-center gap-3 py-7 px-4 rounded-lg shadow-lg
+                   bg-gradient-to-r from-[#1D3557] to-[#457B9D] hover:from-[#17304f] hover:to-[#3f6f85]
+                   transition-transform transform hover:-translate-y-0.5"
       >
         <a
           href="tel:+33756935200"
-          aria-label="Appeler le numéro +33 7 56 93 52 00"
-          className="flex items-center gap-3 px-4 py-3 max-md:w-full "
+          aria-label="Appeler Électricien Marseille - 07 56 93 52 00"
+          className="flex items-center gap-3"
         >
-          <MdLocalPhone
-            className="text-white flex-shrink-0"
-            style={{ height: 24, width: 24 }}
-          />
-          <span className="text-white font-semibold text-base max-w-0 opacity-0 
-            transition-all duration-300 group-hover:max-w-xs group-hover:opacity-100
-             whitespace-nowrap overflow-hidden max-md:max-w-full max-md:opacity-100 max-md:w-[max-content]
-             
-             ">
-            Appelez-nous
+          <span className="p-2 rounded-md bg-[#FFD600] inline-flex">
+            <MdLocalPhone className="w-5 h-5 text-[#1D3557]" />
           </span>
+          <div className="text-left">
+            <div className="font-bold text-2xl text-white">07 56 93 52 00</div>
+            <div className="text-[11px] text-white/70">Dépannage Marseille 24/7</div>
+          </div>
         </a>
       </Button>
 
-      {/* Bouton devis */}
-      <Link href="/contact" passHref className='max-md:w-full'>
+      {/* Devis - bouton secondaire */}
+      <Link href="/contact" aria-label="Demander un devis - Électricien Marseille" passHref>
         <Button
-          variant="send"
-          size="xlg"
-          className="group flex  items-center overflow-hidden 
-          rounded-md shadow-md bg-gradient-to-r from-[#0055AA] to-[#FFD600]
-           hover:from-[#004080] hover:to-[#e6c200] transition-all duration-300 max-md:w-full"
+          asChild
+          className="group flex items-center gap-3 py-7 px-10 W-full rounded-lg shadow-md
+                     bg-[#FF8C00] hover:bg-[#e67600] transition-colors"
         >
-          <IoNewspaperOutline
-            className="text-white flex-shrink-0 ml-4"
-            style={{ height: 24, width: 24 }}
-          />
-          <span className="text-white font-semibold text-base max-w-0 opacity-0
-           transition-all duration-300 group-hover:max-w-xs group-hover:opacity-100 
-           whitespace-nowrap overflow-hidden mr-4
-           max-md:max-w-full max-md:opacity-100 max-md:w-[max-content]
-           ">
-            Un devis ?
-          </span>
+          <a className="flex items-center gap-5">
+            <IoNewspaperOutline className="w-10 h-10 text-[80px] text-[#1D3557]" />
+            <div className="text-left">
+              <div className="font-semibold text-xl text-[#1D3557]">Demander un devis</div>
+              <div className="text-[12px] text-[#1D3557]/80">Intervention rapide — Marseille</div>
+            </div>
+          </a>
         </Button>
       </Link>
     </div>

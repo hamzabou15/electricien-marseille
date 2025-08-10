@@ -1,69 +1,45 @@
-// components/Expertise.tsx
-'use client';
+import { FaCheck } from "react-icons/fa";
 
-import React from 'react';
-import { FaCheck } from 'react-icons/fa';
-
-const Spesification = () => {
+const Specification = () => {
   return (
-    <section className="py-16 bg-gray-50">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-[#0055AA] mb-4">
-            Notre Expertise Technique
-          </h2>
-          <p className="text-xl">
-            Des solutions électriques conformes et sécurisées pour Aix-en-Provence
-          </p>
-        </div>
+    <section className="py-16 container mx-auto px-4 bg-[#f8fafc]">
+      <div className="max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold text-[#1D3557] mb-4">Nos compétences et certifications</h2>
+        <p className="text-gray-700 mb-8">
+          Nos techniciens sont formés aux dernières évolutions normatives (NF C15-100) et utilisent des matériels conformes aux standards français. Nous intervenons sur : diagnostics électriques, mise aux normes, rénovation de tableau, installation d’éclairages LED, domotique, bornes de recharge et protection contre les surtensions.
+        </p>
 
-        <div className="grid md:grid-cols-3 gap-8">
-          {[
-            {
-              title: "Sécurité Électrique",
-              items: [
-                "Diagnostic électricité",
-                "Mise aux normes NFC 15-100",
-                "Protection contre les surtensions",
-                "Détection des défauts d'isolement"
-              ]
-            },
-            {
-              title: "Énergies Nouvelles",
-              items: [
-                "Installation bornes de recharge",
-                "Solutions photovoltaïques",
-                "Optimisation consommation",
-                "Domotique intelligente"
-              ]
-            },
-            {
-              title: "Certifications",
-              items: [
-                "Qualifelec RGE",
-                "Certibat électricité",
-                "OPPQB niveau 3",
-                "Garantie décennale"
-              ]
-            }
-          ].map((category, index) => (
-            <div key={index} className="bg-white p-8 rounded-xl shadow-md">
-              <h3 className="text-xl font-bold text-[#003049] mb-6 pb-2 border-b-2 border-[#FFD600]">
-                {category.title}
-              </h3>
-              <ul className="space-y-3">
-                {category.items.map((item, i) => (
-                  <li key={i} className="flex items-start">
-                    <FaCheck className="text-[#FFD600] mt-1 mr-2 flex-shrink-0" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+        <div className="grid md:grid-cols-3 gap-6">
+          <div className="bg-white p-6 rounded-lg shadow">
+            <h3 className="font-semibold text-[#003049] mb-3">Sécurité & conformité</h3>
+            <ul className="space-y-2 text-gray-700">
+              <li className="flex items-start gap-2"><FaCheck className="text-[#FF8C00] mt-1" /> Diagnostic complet et rapport</li>
+              <li className="flex items-start gap-2"><FaCheck className="text-[#FF8C00] mt-1" /> Remise aux normes NF C15-100</li>
+              <li className="flex items-start gap-2"><FaCheck className="text-[#FF8C00] mt-1" /> Test d’isolement & mise à la terre</li>
+            </ul>
+          </div>
+
+          <div className="bg-white p-6 rounded-lg shadow">
+            <h3 className="font-semibold text-[#003049] mb-3">Installations & rénovations</h3>
+            <ul className="space-y-2 text-gray-700">
+              <li className="flex items-start gap-2"><FaCheck className="text-[#FF8C00] mt-1" /> Tableau électrique – remplacement & optimisation</li>
+              <li className="flex items-start gap-2"><FaCheck className="text-[#FF8C00] mt-1" /> Éclairage intérieur et extérieur</li>
+              <li className="flex items-start gap-2"><FaCheck className="text-[#FF8C00] mt-1" /> Solutions domotiques et scénarios</li>
+            </ul>
+          </div>
+
+          <div className="bg-white p-6 rounded-lg shadow">
+            <h3 className="font-semibold text-[#003049] mb-3">Énergies & mobilité</h3>
+            <ul className="space-y-2 text-gray-700">
+              <li className="flex items-start gap-2"><FaCheck className="text-[#FF8C00] mt-1" /> Bornes de recharge pour VE</li>
+              <li className="flex items-start gap-2"><FaCheck className="text-[#FF8C00] mt-1" /> Installations photovoltaïques (en collaboration)</li>
+              <li className="flex items-start gap-2"><FaCheck className="text-[#FF8C00] mt-1" /> Optimisation consommation</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
   );
 };
-export default Spesification;
+
+export default Specification;

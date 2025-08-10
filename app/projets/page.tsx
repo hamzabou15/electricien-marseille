@@ -1,49 +1,50 @@
+// app/projets/page.tsx
+import SchemaLocalBusiness from '@/components/schema-local-business';
 import Hero from '@/components/projets/Hero';
 import ListProjects from '@/components/projets/ListProjects';
-import SchemaLocalBusiness from '@/components/schema-local-business';
 import type { Metadata } from 'next';
-
+import React from 'react';
 
 export const metadata: Metadata = {
-  title: "Nos Réalisations Électriques à Aix-en-Provence | Électricien Expert",
-  description: "Découvrez nos projets d'électricité à Aix-en-Provence : installations neuves, rénovations, dépannages urgents et mises aux normes NFC 15-100. 22 ans d'expertise locale.",
+  title: "Réalisations électriques — Aix-en-Provence & Marseille | Électricien Expert",
+  description: "Exemples concrets d'installations électriques, rénovations de tableaux, mises aux normes NF C15-100 et dépannages urgents à Aix-en-Provence et Marseille. Interventions rapides 24/7, artisans certifiés.",
   keywords: [
-    "réalisations électricien Aix-en-Provence",
+    "réalisations électricien Marseille",
     "projets électriques Aix-en-Provence",
-    "installation électrique maison",
-    "rénovation tableau électrique",
-    "mise aux normes NFC 15-100",
-    "dépannage électrique urgence",
-    "électricien certifié Aix"
+    "mise aux normes NF C15-100 Marseille",
+    "dépannage électrique Marseille",
+    "installation tableau électrique Aix",
+    "rénovation électrique Marseille"
   ],
   openGraph: {
-    title: "Projets Réalisés - Électricien Expert à Aix-en-Provence",
-    description: "Exemples concrets de nos interventions électriques sur Aix-en-Provence et sa région. Plus de 3500 projets réussis depuis 2003.",
-    url: "https://electricienaixenprovence-sos.fr/projets",
-    images: [{
-      url: "/images/og-projets-electricien-aix.jpg",
-      width: 1200,
-      height: 630,
-      alt: "Projets électriques réalisés par notre électricien à Aix-en-Provence",
-    }],
+    title: "Nos Réalisations — Électricien Expert ( Marseille)",
+    description: "Découvrez nos projets : installations neuves, remises aux normes et dépannages urgents à Aix-en-Provence et Marseille. Plus de 22 ans d'expérience locale.",
+    url: "https://electricienmarseille-expert.fr/projets",
+    images: [
+      {
+        url: "/images/og-projets-electricien-aix.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Projets électriques Marseille"
+      }
+    ]
   },
-  alternates: {
-    canonical: "https://electricienaixenprovence-sos.fr/projets",
-  }
+  alternates: { canonical: "https://electricienmarseille-expert.fr/projets" }
 };
 
 export default function ProjetsPage() {
-    return (
-        <>
-            <SchemaLocalBusiness />
-            <header>
-                <Hero />
-            </header>
-            <main className="flex flex-col items-center justify-center w-full">
-                <section id="list-projects" aria-label="Nos réalisations" className="w-full bg-white">
-                    <ListProjects />
-                </section>
-            </main>
-        </>
-    );
+  return (
+    <>
+      <SchemaLocalBusiness />
+      <header>
+        <Hero />
+      </header>
+
+      <main className="flex flex-col items-center justify-center w-full">
+        <section id="list-projects" aria-label="Nos réalisations" className="w-full bg-white">
+          <ListProjects />
+        </section>
+      </main>
+    </>
+  );
 }

@@ -1,67 +1,50 @@
+import React from 'react';
 import Image from 'next/image';
-import { PiPhoneCallLight } from 'react-icons/pi';
 
 const Presentation = () => {
   return (
-    <section 
-      className="w-full bg-white py-16" 
-      id="services-intro"
-      aria-label="Présentation de nos services d'électricité"
-    >
-      <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
-        <div className="order-2 md:order-1">
-          <Image
-            src={"/images/Electricien-proxmité-aixenprovence.webp"}
-            alt='Électriciens certifiés à Aix-en-Provence'
-            height={500}
-            width={500}
-            className='border-2 border-dashed rounded-xl w-full h-[400px] object-cover '
-          ></Image>
-        </div>
-        
-        <div className="order-1 md:order-2">
-          <span className="text-sm font-semibold text-[#0055AA] uppercase tracking-[4px]">
-            Expertise locale
-          </span>
-          <h2 className="text-3xl font-bold text-[#003049] mt-3 mb-6">
-            Électriciens certifiés à Aix-en-Provence
-          </h2>
-          
-          <p className="text-lg text-gray-700 mb-6">
-            Depuis plus de 20 ans, notre entreprise intervient sur Aix-en-Provence et sa région pour tous travaux d&apos;électricité :
-          </p>
-          
-          <ul className="space-y-3 mb-8">
-            {[
-              "Dépannage d'urgence 24h/24, 7j/7",
-              "Mise aux normes NFC 15-100",
-              "Installation et rénovation de tableaux électriques",
-              "Diagnostic complet des installations",
-              "Éclairage intérieur et extérieur"
-            ].map((item, i) => (
-              <li key={i} className="flex items-start">
-                <div className="bg-[#FFD600] rounded-full w-6 h-6 flex items-center justify-center mr-3 flex-shrink-0">
-                  <span className="text-[#0055AA] font-bold">✓</span>
-                </div>
-                <span className="text-gray-700">{item}</span>
-              </li>
-            ))}
-          </ul>
-          
-          <div className="flex items-center gap-4 mt-8">
-            <a 
-              href="tel:+33756935200" 
-              className="flex items-center gap-2 bg-[#0055AA] text-white px-6 py-3 rounded-lg font-bold hover:bg-[#004488] transition-colors"
-            >
-              <PiPhoneCallLight className="text-xl" />
-              <span>07 56 93 52 00</span>
-            </a>
-            <a 
-              href="/contact" 
-              className="text-[#0055AA] font-bold hover:underline"
-            >
-              Demander un devis
-            </a>
+    <section id="services-intro" aria-label="Présentation de nos services" className="py-16 bg-white">
+      <div className="container mx-auto px-6 max-w-6xl">
+        <div className="grid md:grid-cols-2 gap-10 items-start">
+          <div>
+            <h2 className="text-3xl font-bold text-[#1D3557] mb-4">Des services électriques complets — Marseille & environs</h2>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+              En tant qu&apos;<strong>électricien à Marseille</strong>, nous intervenons sur tout le territoire : Vieux-Port, La Joliette, Castellane, Prado, Les Cinq-Avenues, et les communes du Pays d&apos;Aix.
+              Nos interventions couvrent le dépannage d&apos;urgence, la mise aux normes NF C15-100, la rénovation électrique complète, l&apos;installation de tableaux modulaires, ainsi que des solutions de domotique et bornes de recharge.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+              Nous mettons l&apos;accent sur la <strong>réactivité</strong> : prise d&apos;appel rapide, diagnostic clair et intervention avec véhicule atelier équipé. Chaque intervention est documentée — diagnostic, actions réalisées, pièces posées et recommandations — pour assurer traçabilité et conformité.
+            </p>
+
+            <h3 className="text-2xl font-semibold text-[#1D3557] mt-6 mb-3">Nos engagements qualité</h3>
+            <ul className="list-disc ml-5 text-gray-700 space-y-3 mb-4">
+              <li><strong>Intervention prioritaire 24/7</strong> pour les urgences sur Marseille centre et quartiers proches.</li>
+              <li><strong>Devis transparent</strong> et chiffrage précis avant tout travail.</li>
+              <li><strong>Respect des normes NF C15-100</strong> avec certificats fournis pour travaux majeurs.</li>
+              <li><strong>Matériel de grandes marques</strong> (Legrand, Schneider, Hager) et garantie sur pièces et main d’œuvre.</li>
+            </ul>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+              Pour les copropriétés et les commerces, nous proposons des audits et contrats de maintenance pour anticiper les pannes et planifier les remises aux normes. Nous travaillons en coordination avec les syndics, bureaux d&apos;études et fournisseurs locaux pour livrer des solutions pérennes et conformes aux réglementations.
+            </p>
+
+            <h3 className="text-2xl font-semibold text-[#1D3557] mt-6 mb-3">Exemples d’interventions courantes</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              Panne de courant générale, disjoncteur qui saute à répétition, remplacement de tableau vétuste, installation d’éclairage LED, pose de prises spécialisées pour électroménager, mise en place de borne de recharge pour véhicule électrique, et automatisation via domotique.
+            </p>
+
+            <div className="mt-6">
+              <a href="tel:+33756935200" className="inline-flex items-center gap-3 bg-[#FF8C00] hover:bg-[#e67e22] text-[#1D3557] px-6 py-3 rounded-full font-semibold shadow-lg">
+                Appel immédiat — 07 56 93 52 00
+              </a>
+            </div>
+          </div>
+
+          <div className="space-y-6">
+            <Image src="/images/service-detail-1.webp" alt="Dépannage électricité Marseille" width={800} height={560} className="rounded-xl shadow-lg object-cover" />
+            <Image src="/images/service-detail-2.webp" alt="Mise aux normes NF C15-100 Marseille" width={800} height={560} className="rounded-xl shadow-lg object-cover" />
           </div>
         </div>
       </div>

@@ -14,7 +14,7 @@ import {
 const services = [
     {
         img: "/images/electricien-reaparation.webp",
-        title: "Électricien urgence panne à Aix En Provence",
+        title: "Électricien urgence panne à Marseille",
         description: "Intervention rapide 7j/7 en cas de panne électrique totale ou partielle, avec solution immédiate.",
     },
     {
@@ -25,16 +25,16 @@ const services = [
     {
         img: "/images/electricien-sur-aixenprovence2.webp",
         title: "Réparation de coupures générales ou partielles",
-        description: "Traitement rapide des coupures de courant dans votre logement ou local professionnel à Aix En Provence.",
+        description: "Traitement rapide des coupures de courant dans votre logement ou local professionnel à Marseille.",
     },
     {
         img: "/images/un-electricien-sur-aixenprovence.webp",
-        title: "Diagnostic de panne électrique à Aix En Provence",
+        title: "Diagnostic de panne électrique à Marseille",
         description: "Analyse complète et test des circuits pour localiser les défauts de votre installation.",
     },
     {
         img: "/images/electricien-sur-aixenprovence2.webp",
-        title: "Remplacement de tableau électrique à Aix En Provence",
+        title: "Remplacement de tableau électrique à Marseille",
         description: "Remplacement sécurisé et conforme des tableaux électriques obsolètes ou endommagés.",
     },
 
@@ -44,8 +44,8 @@ const services = [
 const Services = () => {
     return (
         <section
-            id="services-electricien-Aix En Provence"
-            aria-label="Nos prestations électriques à Aix En Provence"
+            id="services-electricien-Marseille"
+            aria-label="Nos prestations électriques à Marseille"
             className="w-full py-24 px-16 bg-white max-md:px-8"
         >
             <div className="flex flex-col items-center justify-center mb-12 px-6 sm:px-20 gap-6 max-md:gap-5 xl:max-w-[1300px] xl:mx-auto">
@@ -54,10 +54,10 @@ const Services = () => {
                 </p>
 
                 <h2 className="text-[40px]  leading-[1.15em] font-bold tracking-[-1.5px] text-center text-[#003049] max-lg:text-[36px] max-md:text-[32px] ">
-                    Électricien à <span className='text-[#c1121f]'>Aix En Provence</span> : dépannage, mise aux normes, tableaux
+                    Électricien à <span className='text-[#c1121f]'>Marseille</span> : dépannage, mise aux normes, tableaux
                 </h2>
                 <p className="text-[17px] text-[#2E2937BF] text-center max-w-3xl leading-7 max-md:text-base" >
-                    Interventions rapides à Aix En Provence pour tout type de besoin électrique : urgence, diagnostic, remise aux normes NF C 15-100, remplacement de tableaux et réparations.
+                    Interventions rapides à Marseille pour tout type de besoin électrique : urgence, diagnostic, remise aux normes NF C 15-100, remplacement de tableaux et réparations.
                 </p>
             </div>
 

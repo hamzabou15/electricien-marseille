@@ -4,28 +4,28 @@ const SchemaLocalBusiness = () => {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "Electrician",
-    "name": "SOS Électricien Aix-en-Provence",
-    "image": "https://electricienaixenprovence-sos.fr/images/electricien-aixenprovence-expert.webp",
-    "url": "https://electricienaixenprovence-sos.fr",
+    "name": "SOS Électricien Marseille",
+    "image": "https://electricienmarseille-expert.fr/images/electricien-marseille.webp",
+    "url": "https://electricienmarseille-expert.fr",
     "telephone": "+33756935200",
     "priceRange": "€€",
-    "description": "Électricien certifié à Aix-en-Provence pour dépannages, installations électriques, mises aux normes et rénovations. Intervention rapide et garantie 7j/7.",
+    "description": "Électricien certifié à Marseille pour dépannages, installations électriques, mises aux normes et rénovations. Intervention rapide et garantie 7j/7.",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "12 Rue Masséna",
-      "addressLocality": "Aix-en-Provence",
+      "streetAddress": "123 Rue de la République",
+      "addressLocality": "Marseille",
       "addressRegion": "Provence-Alpes-Côte d’Azur",
-      "postalCode": "13100",
+      "postalCode": "13001",
       "addressCountry": "FR"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 43.526302,
-      "longitude": 5.445429
+      "latitude": 43.296482,
+      "longitude": 5.36978
     },
     "areaServed": {
       "@type": "Place",
-      "name": "Aix-en-Provence et ses environs"
+      "name": "Marseille et ses environs"
     },
     "openingHoursSpecification": [
       {
@@ -60,7 +60,7 @@ const SchemaLocalBusiness = () => {
           "@type": "Person",
           "name": "Marie Lemoine"
         },
-        "reviewBody": "Excellent service, électricien très professionnel à Aix-en-Provence. Je recommande vivement !"
+        "reviewBody": "Excellent service, électricien très professionnel. Je recommande vivement !"
       },
       {
         "@type": "Review",
@@ -73,7 +73,7 @@ const SchemaLocalBusiness = () => {
           "@type": "Person",
           "name": "Sofiane B."
         },
-        "reviewBody": "Rapide, ponctuel et efficace. Intervention nickel dans mon appartement à Aix-en-Provence centre."
+        "reviewBody": "Rapide, ponctuel et efficace. Intervention nickel dans mon appartement à Marseille centre."
       },
       {
         "@type": "Review",
@@ -91,11 +91,14 @@ const SchemaLocalBusiness = () => {
     ]
   };
 
-  return (
+ return (
     <Script
       id="schema-local-business"
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
+      strategy="afterInteractive"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(schemaData)
+      }}
     />
   );
 };

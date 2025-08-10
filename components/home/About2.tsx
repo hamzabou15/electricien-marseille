@@ -1,4 +1,4 @@
-"use client";
+'use client';
 import React from 'react';
 import { FaCheck } from 'react-icons/fa';
 import { Button } from '../ui/button';
@@ -9,18 +9,18 @@ import { motion } from 'framer-motion';
 
 const About2 = () => {
   const features = [
-    "Intervention en 30 minutes sur Aix-en-Provence",
+    "Intervention en 30 minutes sur Marseille",
     "Devis gratuit et conseils professionnels",
     "Électricien certifié et assuré",
     "Service 24h/7j pour urgences électriques",
-    "Clientèle satisfaite dans tout le pays d'Aix",
+    "Clientèle satisfaite dans toute la région PACA",
     "Matériel haut de gamme et conforme aux normes"
   ];
 
   return (
     <section
-      className="w-full py-16 bg-gradient-to-br from-[#f0f7ff] to-[#e6f2ff]"
-      aria-label="Pourquoi choisir notre service d'électricien à Aix-en-Provence"
+      className="w-full py-16 bg-gradient-to-br from-[#EFF7FF] to-[#EAF4FF]"
+      aria-label="Pourquoi choisir notre service d&apos;électricien à Marseille"
     >
       <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Image à gauche - Animation d'apparition */}
@@ -34,13 +34,13 @@ const About2 = () => {
           <Image
             width={800}
             height={800}
-            alt='Électricien professionnel intervenant à Aix-en-Provence'
-            src='/images/electricien-aixenprovence-expert.webp'
+            alt='Électricien professionnel intervenant à Marseille'
+            src='/images/electricien-marseille-expert.webp'
             className="w-full object-cover aspect-square lg:aspect-video"
           />
-          <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#0055AA] to-transparent p-6 text-white">
+          <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#1D3557] to-transparent p-6 text-white">
             <p className="font-bold text-lg">Intervention rapide 7j/7</p>
-            <p className="text-sm mt-1">Sur Aix-en-Provence et ses environs</p>
+            <p className="text-sm mt-1">Sur Marseille et ses environs</p>
           </div>
         </motion.div>
 
@@ -53,43 +53,41 @@ const About2 = () => {
         >
           <div className="flex flex-col gap-6">
             <div>
-              <span className="inline-block px-4 py-1 bg-[#FFD600] text-[#0055AA] text-sm font-bold rounded-full mb-4">
+              <span className="inline-block px-4 py-1 bg-[#FF8C00] text-[#1D3557] text-sm font-bold rounded-full mb-4">
                 EXPERT ÉLECTRICIEN
               </span>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#0055AA] mb-4">
-                Votre électricien de confiance à <span className="text-[#FFD600]">Aix-en-Provence</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1D3557] mb-4">
+                Votre électricien de confiance à <span className="text-[#FF8C00]">Marseille</span>
               </h2>
               <p className="text-lg text-gray-700 mb-6">
-                Artisan électricien certifié basé à Aix-en-Provence, j&apos;interviens rapidement pour tous vos besoins électriques :
-                dépannages urgents, installations sécurisées, mises aux normes NF C 15-100 et solutions domotiques.
-                Bénéficiez d&apos;un travail certifié, d&apos;un devis gratuit et d&apos;une intervention possible le jour même.
+                Artisan électricien certifié basé à Marseille, j&apos;interviens rapidement pour tous vos besoins électriques : dépannages urgents, installations sécurisées, mises aux normes NF C15-100 et solutions domotiques. Bénéficiez d&apos;un travail certifié, d&apos;un devis gratuit et d&apos;une intervention possible le jour même.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
               {features.map((feature, index) => (
                 <div key={index} className="flex items-start gap-3">
-                  <FaCheck className="text-[#FFD600] mt-1 flex-shrink-0 text-xl" />
+                  <FaCheck className="text-[#FF8C00] mt-1 flex-shrink-0 text-xl" />
                   <span className="font-medium text-gray-800">{feature}</span>
                 </div>
               ))}
             </div>
 
             <div className="flex flex-wrap gap-4 mt-4">
-              <Button className="bg-[#0055AA] hover:bg-[#004488] text-white py-4 px-8 flex items-center gap-2 font-bold text-lg">
+              <Button className="bg-[#1D3557] hover:bg-[#0f2a44] text-white py-4 px-8 flex items-center gap-2 font-bold text-lg">
                 Demander un devis
-                <FaArrowRight className="text-[#FFD600]" />
+                <FaArrowRight className="text-[#FF8C00]" />
               </Button>
 
               <div className="flex items-center gap-3 bg-white p-3 rounded-lg shadow-md">
-                <div className="bg-[#0055AA] text-white p-3 rounded-full">
+                <div className="bg-[#1D3557] text-white p-3 rounded-full">
                   <FaPhoneAlt className="text-xl" />
                 </div>
                 <div>
                   <p className="text-sm text-gray-600">Urgence 24h/24</p>
                   <a
                     href="tel:+33756935200"
-                    className="text-xl font-bold text-[#0055AA] hover:text-[#004488] transition-colors"
+                    className="text-xl font-bold text-[#1D3557] hover:text-[#0f2a44] transition-colors"
                   >
                     07 56 93 52 00
                   </a>
@@ -97,9 +95,9 @@ const About2 = () => {
               </div>
             </div>
 
-            <div className="mt-6 p-4 bg-white border-l-4 border-[#FFD600] rounded-r-lg shadow-sm">
+            <div className="mt-6 p-4 bg-white border-l-4 border-[#FF8C00] rounded-r-lg shadow-sm">
               <p className="font-semibold text-gray-800">
-                Une intervention rapide et professionnelle sur Aix-en-Provence pour votre sécurité électrique.
+                Une intervention rapide et professionnelle sur Marseille pour votre sécurité électrique.
               </p>
             </div>
           </div>

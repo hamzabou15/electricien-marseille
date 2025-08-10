@@ -1,149 +1,283 @@
 export const servicesData = [
   {
-    title: "Dépannage Électrique Urgence 24h/24 à Aix-en-Provence",
-    slug: "depannage-electrique-urgence-aix-en-provence",
-    location: "Aix-en-Provence et environs",
+    title: "Dépannage électrique URGENCE 24/7 à Marseille",
+    slug: "depannage-electrique-urgence-marseille",
+    location: "Marseille centre, Vieux-Port, La Joliette, Prado, Castellane",
     description:
-      "Électricien d'urgence à Aix-en-Provence pour pannes de courant, disjoncteurs qui sautent et courts-circuits. Intervention rapide en moins de 30 minutes 7j/7.",
-    keywords:
-      "dépannage électrique Aix-en-Provence, électricien urgence, panne courant, disjoncteur saute, réparation électrique",
-    image: "/images/depannage-urgence-aix.webp",
-    secondaryImage: "/images/electricien-intervention-urgence.webp",
+      "Intervention d’urgence 24h/24 sur Marseille : coupures, courts-circuits, disjonctions. Déplacement rapide, devis transparent et réparation sécurisée.",
+    keywords: "dépannage électrique Marseille, électricien urgence Marseille 24/7, panne courant Marseille",
+    image: "/images/depannage-urgence-marseille.webp",
     benefits: [
-      "Intervention en moins de 30 min sur Aix et sa région",
-      "Équipes disponibles 24h/24, 7j/7 et jours fériés",
-      "Diagnostic précis et réparation immédiate",
-      "Matériel professionnel dans chaque véhicule"
+      "Intervention prioritaire en centre-ville (objectif < 30–60 min)",
+      "Techniciens équipés véhicule atelier",
+      "Diagnostic et réparation sur place",
+      "Devis et rapport écrits après intervention"
     ],
     serviceBenefitsDescription1:
-      "Notre service de dépannage électrique à Aix-en-Provence intervient pour toutes urgences : panne générale, disjoncteur qui saute, court-circuit ou problème d'installation.",
+      "Nos équipes mobiles basées à Marseille assurent une intervention prioritaire pour les urgences dans les quartiers les plus actifs : Vieux-Port, La Joliette, Castellane, Prado et zones voisines. Lors d’une panne, nous privilégions d’abord la sécurité (coupure, isolations), puis un diagnostic rapide pour rétablir l’alimentation dans les meilleurs délais.",
     serviceBenefitsDescription2:
-      "Nos électriciens certifiés se déplacent rapidement dans tout Aix-en-Provence (centre-ville, Jas de Bouffan, Puyricard, Les Milles...) équipés pour résoudre votre problème électrique immédiatement. Que ce soit pour une simple prise défectueuse ou une panne complexe, nous garantissons une intervention rapide et sécurisée pour rétablir votre électricité dans les meilleurs délais."
+      "Le protocole d’urgence combine appel immédiat, évaluation téléphonique, arrivée rapide du technicien et remise en service sécurisée. Après chaque dépannage nous fournissons un compte-rendu, des photos et des recommandations pour éviter de nouvelles pannes — utile pour assurances et propriétaires."
   },
+
   {
-    title: "Installation Électrique Neuve à Aix-en-Provence",
-    slug: "installation-electrique-neuve-aix-en-provence",
-    location: "Aix-en-Provence et environs",
+    title: "Mise aux normes NF C15-100 à Marseille",
+    slug: "mise-aux-normes-nf-c15-100-marseille",
+    location: "Marseille (appartements anciens, villas Prado, copropriétés)",
     description:
-      "Installation électrique complète pour maisons neuves, extensions et rénovations à Aix-en-Provence. Conformité NF C 15-100 garantie.",
-    keywords:
-      "installation électrique Aix-en-Provence, électricien maison neuve, tableau électrique, câblage électrique, norme NFC 15-100",
-    image: "/images/installation-electrique-neuve.webp",
-    secondaryImage: "/images/tableau-electrique-installation.webp",
+      "Remise en conformité conforme à la norme NF C15-100 : mise à la terre, protections différentielles, tableau et attestations officielles.",
+    keywords: "mise aux normes Marseille, NF C15-100 Marseille, rénovation conformité électrique",
+    image: "/images/mise-aux-normes-marseille.webp",
     benefits: [
-      "Plan électrique personnalisé",
-      "Matériel haute qualité (Legrand, Schneider)",
-      "Conformité totale aux normes en vigueur",
-      "Garantie décennale sur les installations"
+      "Attestation de conformité fournie",
+      "Travail conforme aux exigences assurance",
+      "Protection renforcée des circuits",
+      "Remise en état sans casse excessive"
     ],
     serviceBenefitsDescription1:
-      "Pour votre projet de construction ou d'extension à Aix-en-Provence, nous réalisons des installations électriques neuves conformes et sécurisées.",
+      "La mise aux normes NF C15-100 garantit la sécurité électrique de votre logement et est souvent requise lors d’une vente ou d’une mise en location. Nous intervenons dans les immeubles anciens du centre (La Canebière, Le Panier) comme dans les villas du Prado pour réaliser des remises aux normes complètes et documentées.",
     serviceBenefitsDescription2:
-      "De la conception du plan électrique à la pose des derniers interrupteurs, nos électriciens interviennent sur tout le territoire d'Aix-en-Provence pour installer des tableaux modernes, des circuits sécurisés et des solutions énergétiques optimisées. Chaque installation est réalisée dans le strict respect de la norme NF C 15-100 et contrôlée par nos soins avant la mise en service."
+      "Nos techniciens vérifient la mise à la terre, remplacent ou installent des disjoncteurs différentiels adaptés, renouvellent le câblage dangereux et vous remettent un dossier technique ainsi qu’une attestation conforme aux pratiques des diagnostiqueurs immobiliers."
   },
+
   {
-    title: "Rénovation Électrique Complète à Aix-en-Provence",
-    slug: "renovation-electrique-aix-en-provence",
-    location: "Aix-en-Provence et environs",
+    title: "Installation & rénovation de tableaux électriques à Marseille",
+    slug: "installation-tableau-electrique-marseille",
+    location: "Marseille et communes proches (Aubagne, Allauch, Vitrolles)",
     description:
-      "Remise aux normes et modernisation d'installations électriques anciennes à Aix-en-Provence. Sécurisez votre logement avec nos électriciens experts.",
-    keywords:
-      "rénovation électrique Aix-en-Provence, mise aux normes électricité, remplacement tableau électrique, sécurité électrique, norme NFC 15-100",
-    image: "/images/renovation-electrique-aix.webp",
-    secondaryImage: "/images/mise-aux-normes-tableau.webp",
+      "Remplacement et installation de tableaux modulaires, protections différentielles, parafoudres et optimisation de distribution électrique.",
+    keywords: "tableau électrique Marseille, remplacement tableau Marseille, disjoncteur Marseille",
+    image: "/images/tableau-electrique-marseille.webp",
     benefits: [
-      "Diagnostic complet gratuit",
-      "Remplacement des éléments vétustes",
-      "Sécurisation des circuits électriques",
-      "Conformité NFC 15-100 garantie"
+      "Tableaux modulaires modernes",
+      "Protections adaptées (différentiels, parafoudre)",
+      "Pose esthétique et sécurisée",
+      "Documentation et schéma fournis"
     ],
     serviceBenefitsDescription1:
-      "Votre installation électrique à Aix-en-Provence est ancienne ou présente des risques? Nous réalisons des rénovations complètes pour votre sécurité.",
+      "Les tableaux vétustes sont une source fréquente d’incidents électriques. Nous proposons des tableaux modulaires évolutifs, dimensionnés selon votre consommation et les contraintes du bâtiment. Chaque installation inclut la sélection de protections adaptées et la pose soignée, essentielle dans les immeubles haussmanniens du centre ou les logements contemporains du Prado.",
     serviceBenefitsDescription2:
-      "Spécialistes de la rénovation électrique sur Aix-en-Provence, nous intervenons dans les appartements anciens du centre-ville comme dans les villas des quartiers résidentiels pour remplacer tableaux vétustes, câblages défectueux et prises dangereuses. Notre objectif : vous offrir une installation sécurisée, aux normes et économe en énergie, sans poussière ni désagrément majeur."
+      "Après remplacement, nous effectuons des tests complets (mesures d’isolement, essais différentiels) et vous fournissons un schéma et un rapport technique. Cela facilite les interventions futures et rassure les assureurs en cas de sinistre."
   },
+
   {
-    title: "Mise aux Normes NFC 15-100 à Aix-en-Provence",
-    slug: "mise-aux-normes-electrique-aix-en-provence",
-    location: "Aix-en-Provence et environs",
+    title: "Bornes de recharge pour VE & solutions domotiques à Marseille",
+    slug: "borne-recharge-domotique-marseille",
+    location: "Maisons, résidences, parkings privés Marseille, Aubagne",
     description:
-      "Conformité de votre installation électrique à la norme NFC 15-100 par des électriciens certifiés à Aix-en-Provence. Obligatoire pour la vente immobilière.",
-    keywords:
-      "mise aux normes électrique Aix-en-Provence, norme NFC 15-100, conformité électrique, électricien certifié, diagnostic immobilier",
-    image: "/images/mise-aux-normes-aixenprovence.webp",
-    secondaryImage: "/images/mise-aux-normes-aixenprovence.webp",
+      "Installation de bornes de recharge pour véhicules électriques et intégration domotique (éclairage connecté, pilotage, scénarios).",
+    keywords: "borne recharge Marseille, installation borne VE Marseille, domotique Marseille",
+    image: "/images/borne-recharge-marseille.webp",
     benefits: [
-      "Attestation de conformité officielle",
-      "Préparation aux diagnostics immobiliers",
-      "Protection contre les risques électriques",
-      "Éligibilité aux assurances habitation"
+      "Étude de compatibilité et dimensionnement",
+      "Pilotage via application mobile",
+      "Installation sécurisée et conforme",
+      "Intégration design et discrète"
     ],
     serviceBenefitsDescription1:
-      "La mise aux normes NFC 15-100 est indispensable pour tout logement à Aix-en-Provence, surtout lors d'une vente ou location.",
+      "Que vous ayez une maison individuelle ou un parking privé en résidence, nous évaluons la puissance disponible, proposons la borne la plus adaptée et réalisons le raccordement conforme aux prescriptions Enedis. Nous gérons les aspects techniques et administratifs pour simplifier la mise en service.",
     serviceBenefitsDescription2:
-      "Nos électriciens agréés à Aix-en-Provence réalisent la mise en conformité de votre installation selon la norme NFC 15-100 : mise à la terre, installation de disjoncteurs différentiels, pose de prises sécurisées, et sécurisation des circuits. Nous fournissons un certificat de conformité reconnu par les assurances et nécessaire pour les transactions immobilières dans la région."
+      "Pour la domotique, nous installons des solutions d’éclairage intelligent, de pilotage de volets et de gestion énergétique pour réduire votre consommation. Les systèmes sont paramétrables et faciles d’utilisation pour gagner en confort au quotidien."
   },
+
+  /* ---------- nouveaux services pour Marseille ---------- */
+
   {
-    title: "Éclairage Extérieur & Jardin à Aix-en-Provence",
-    slug: "eclairage-exterieur-jardin-aix-en-provence",
-    location: "Aix-en-Provence et environs",
+    title: "Rénovation électrique complète à Marseille",
+    slug: "renovation-electrique-marseille",
+    location: "Appartements anciens (Le Panier, Cinq-Avenues), maisons Prado et Roucas",
     description:
-      "Installation d'éclairage LED pour jardins, terrasses et allées à Aix-en-Provence. Solutions esthétiques, sécuritaires et économes en énergie.",
-    keywords:
-      "éclairage extérieur Aix-en-Provence, spots jardin LED, éclairage terrasse, détecteur mouvement, électricien paysagiste",
-    image: "/images/eclairage-exterieur-aix.webp",
-    secondaryImage: "/images/spot-jardin-led.webp",
+      "Rénovation complète : câblage, prises, éclairage, tableaux et conformité. Idéal pour appartements anciens du centre ville.",
+    keywords: "rénovation électrique Marseille, remise à neuf électrique Marseille",
+    image: "/images/renovation-electrique-marseille.webp",
     benefits: [
-      "Éclairage design et sécuritaire",
-      "LED basse consommation (jusqu'à -80%)",
-      "Automatisation avec détecteurs crépusculaires",
-      "Installation discrète et durable"
+      "Diagnostic détaillé et devis clair",
+      "Remplacement complet du câblage si nécessaire",
+      "Finitions discrètes et soignées",
+      "Garantie travaux et suivi"
     ],
     serviceBenefitsDescription1:
-      "Mettez en valeur votre jardin aixois avec un éclairage extérieur professionnel et économe.",
+      "Les logements anciens de Marseille nécessitent souvent une remise à niveau électrique complète. Nous réalisons un audit initial, proposons un plan de travaux adapté à votre budget et exécutons la rénovation avec un souci constant de propreté et de finition — particulièrement apprécié dans les appartements du Vieux-Port et des quartiers historiques.",
     serviceBenefitsDescription2:
-      "De la simple applique murale à l'éclairage paysager complet, nous concevons des solutions lumineuses adaptées aux jardins, terrasses et allées d'Aix-en-Provence. Nos installations combinent esthétisme provençal et technologie LED économe, avec options de programmation et détection de mouvement pour une sécurité optimale sans gaspillage énergétique."
+      "Outre la sécurité, la rénovation permet d’améliorer le confort (prises supplémentaires, circuits dédiés pour équipements lourds, éclairage LED). Chaque chantier est livré avec un dossier technique et un suivi après travaux."
   },
+
   {
-    title: "Tableaux Électriques & Compteurs à Aix-en-Provence",
-    slug: "tableaux-electriques-compteurs-aix-en-provence",
-    location: "Aix-en-Provence et environs",
+    title: "Éclairage extérieur & valorisation paysagère à Marseille",
+    slug: "eclairage-exterieur-marseille",
+    location: "Terrasses, jardins, façades Prado, quartiers littoraux",
     description:
-      "Installation, remplacement et sécurisation de tableaux électriques à Aix-en-Provence. Solutions modernes pour une distribution électrique optimale.",
-    keywords:
-      "tableau électrique Aix-en-Provence, remplacement compteur, disjoncteur différentiel, électricien tableau, sécurité électrique",
-    image: "/images/tableau-electrique-aixenprovence.webp",
-    secondaryImage: "/images/compteur-linky-installation.webp",
+      "Conception et pose d'éclairages extérieurs LED pour allées, terrasses et mises en lumière architecturale.",
+    keywords: "éclairage extérieur Marseille, spots jardin Marseille, éclairage façade Marseille",
+    image: "/images/eclairage-exterieur-marseille.webp",
     benefits: [
-      "Tableaux modulaires évolutifs",
-      "Protection contre les surtensions",
-      "Optimisation de la distribution électrique",
-      "Pose de compteurs Linky certifiée"
+      "Conception sur-mesure selon l'environnement",
+      "LED basse consommation durable",
+      "Programmation & détecteurs crépusculaires",
+      "Pose résistante aux intempéries"
     ],
     serviceBenefitsDescription1:
-      "Votre tableau électrique à Aix-en-Provence est vétuste ou insuffisant? Nous proposons des solutions modernes et sécurisées.",
+      "Nous réalisons des projets d’éclairage sur-mesure pour sublimer façades et jardins, en respectant le caractère provençal et l’environnement littoral de la ville. Nos solutions privilégient les LED à faible consommation et des matériels conçus pour l’extérieur.",
     serviceBenefitsDescription2:
-      "Spécialistes des tableaux électriques sur Aix-en-Provence, nous installons des équipements modulaires performants avec protections différentielles, parafoudres et sectionneurs. Nous intervenons aussi pour la pose et le raccordement de compteurs Linky en partenariat avec Enedis, toujours dans le respect des normes de sécurité en vigueur dans les Bouches-du-Rhône."
+      "La pose inclut le choix des luminaires, la gestion des câbles enterrés si nécessaire et la programmation pour diminuer la consommation. Ces installations améliorent la sécurité et la mise en valeur des biens."
   },
+
   {
-    title: "Solutions Domotiques à Aix-en-Provence",
-    slug: "domotique-electricien-aix-en-provence",
-    location: "Aix-en-Provence et environs",
+    title: "Diagnostic électrique complet & audit (vente/location) Marseille",
+    slug: "diagnostic-electrique-marseille",
+    location: "Agences immobilières, copropriétés, particuliers Marseille",
     description:
-      "Automatisation de votre habitat à Aix-en-Provence : éclairage intelligent, chauffage connecté, volets motorisés et systèmes de sécurité.",
-    keywords:
-      "domotique Aix-en-Provence, maison connectée, éclairage intelligent, chauffage connecté, volets motorisés",
-    image: "/images/domotique-maison-connectee.webp",
-    secondaryImage: "/images/thermostat-connecte-installation.webp",
+      "Diagnostic réglementaire et audit complet de votre installation pour vente, location ou sécurité domestique.",
+    keywords: "diagnostic électrique Marseille, audit électrique vente Marseille",
+    image: "/images/diagnostic-electrique-marseille.webp",
     benefits: [
-      "Pilotage centralisé via smartphone",
-      "Économies d'énergie garanties",
-      "Sécurité renforcée (alarmes, détecteurs)",
-      "Installation discrète et esthétique"
+      "Rapport conforme au marché immobilier",
+      "Préconisations chiffrées",
+      "Photos et repérage des anomalies",
+      "Intervention rapide pour dossier"
     ],
     serviceBenefitsDescription1:
-      "Transformez votre maison d'Aix-en-Provence en habitat intelligent avec nos solutions domotiques sur mesure.",
+      "Nous réalisons un diagnostic complet pour l’immobilier : relevé des anomalies, repérage des mises à la terre manquantes, vérification des protections et restitution d’un rapport détaillé, utilisable pour la vente ou la location.",
     serviceBenefitsDescription2:
-      "De la simple programmation d'éclairage à la gestion complète de votre habitat, nos électriciens spécialisés en domotique installent à Aix-en-Provence des systèmes connectés pour contrôler lumières, chauffage, volets roulants et sécurité. Ces solutions, particulièrement adaptées au climat provençal, vous permettent de réaliser jusqu'à 30% d'économies d'énergie tout en améliorant votre confort quotidien."
+      "Le rapport comprend des préconisations priorisées et un chiffrage estimatif des travaux. Nous pouvons assurer ensuite les remises aux normes recommandées pour faciliter la transaction."
+  },
+
+  {
+    title: "Chauffe-eau électrique & chauffage : installation et dépannage à Marseille",
+    slug: "chauffe-eau-chauffage-marseille",
+    location: "Logements, immeubles, résidences Marseille",
+    description:
+      "Pose, remplacement et maintenance de chauffe-eau électriques et solutions de chauffage électrique avec optimisation énergétique.",
+    keywords: "chauffe-eau Marseille, réparation chauffe-eau Marseille, chauffage électrique Marseille",
+    image: "/images/chauffe-eau-marseille.webp",
+    benefits: [
+      "Dimensionnement adapté selon consommation",
+      "Raccordement et protections conformes",
+      "Réglage pour économies d'énergie",
+      "Intervention et dépannage rapides"
+    ],
+    serviceBenefitsDescription1:
+      "Nous proposons l’installation et le remplacement de chauffe-eau électriques, en garantissant un raccordement conforme et des protections adaptées. Nous conseillons également des solutions économiques (programmation, chauffe-eau à heures creuses) pour réduire la facture.",
+    serviceBenefitsDescription2:
+      "En cas de panne, notre intervention vise à rétablir rapidement l’eau chaude, diagnostiquer la cause et proposer le remplacement des pièces ou du groupe complet si nécessaire, avec un suivi client transparent."
+  },
+
+  {
+    title: "Sécurité électrique : alarmes, détecteurs & systèmes connectés à Marseille",
+    slug: "securite-electrique-alarmes-marseille",
+    location: "Maisons, commerces, locaux professionnels Marseille",
+    description:
+      "Installation et maintenance de détecteurs de fumée, alarmes connectées et systèmes anti-intrusion intégrés à la domotique.",
+    keywords: "alarme Marseille, détecteur fumée Marseille, sécurité connectée Marseille",
+    image: "/images/securite-alarmes-marseille.webp",
+    benefits: [
+      "Solutions connectées et notifications smartphone",
+      "Intégration domotique possible",
+      "Installation discrète et fiable",
+      "Maintenance et tests réguliers"
+    ],
+    serviceBenefitsDescription1:
+      "Nous installons des systèmes de sécurité pour protéger habitations et commerces : détecteurs, capteurs et alarmes avec options de télésurveillance. Les solutions modernes permettent d’être alerté instantanément via smartphone et de connecter la sécurité à d’autres services domotiques.",
+    serviceBenefitsDescription2:
+      "Chaque installation inclut des tests de bon fonctionnement, une formation rapide des occupants et un planning de maintenance pour assurer une fiabilité durable."
+  },
+
+  {
+    title: "Raccordement compteur & interventions Linky à Marseille",
+    slug: "raccordement-compteur-linky-marseille",
+    location: "Marseille et communes limitrophes",
+    description:
+      "Pose, remplacement et paramétrage de compteurs (Linky) et coordination avec Enedis pour raccordement et relevés.",
+    keywords: "compteur Linky Marseille, raccordement compteur Marseille, Enedis Marseille",
+    image: "/images/compteur-linky-marseille.webp",
+    benefits: [
+      "Coordination complète avec Enedis",
+      "Raccordement conforme et sécurisé",
+      "Paramétrage & vérification après pose",
+      "Dossier administratif fourni"
+    ],
+    serviceBenefitsDescription1:
+      "Nous assurons le raccordement et la pose technique de compteurs Linky en conformité avec les exigences d’Enedis. Nous vérifions les protections en amont et réalisons les connexions nécessaires pour garantir un fonctionnement optimal.",
+    serviceBenefitsDescription2:
+      "Après l’intervention, nous fournissons le dossier technique récapitulatif et vérifions la bonne transmission des données au gestionnaire réseau. Nous traitons également les demandes de modification de puissance ou de raccordement spécifique."
+  },
+
+  {
+    title: "Contrat de maintenance & dépannage préventif à Marseille",
+    slug: "contrat-maintenance-marseille",
+    location: "Copropriétés, commerces, entreprises, particuliers Marseille",
+    description:
+      "Contrats annuels de maintenance : visites programmées, contrôles électriques et intervention prioritaire en cas d'urgence.",
+    keywords: "contrat maintenance électrique Marseille, maintenance préventive Marseille",
+    image: "/images/maintenance-electricien-marseille.webp",
+    benefits: [
+      "Visites planifiées et rapports détaillés",
+      "Intervention prioritaire 24/7",
+      "Plan d'entretien pour limiter pannes",
+      "Coûts maîtrisés et prévisibles"
+    ],
+    serviceBenefitsDescription1:
+      "Le contrat de maintenance préventive permet de réduire fortement les risques d’incident en assurant des vérifications régulières et des mises à jour de protections. Idéal pour syndics, commerces et propriétaires soucieux de sécurité.",
+    serviceBenefitsDescription2:
+      "Les interventions programmées incluent le contrôle des tableaux, tests des dispositifs différentiels, vérification des éclairages de sécurité et recommandations chiffrées pour les améliorations nécessaires."
+  },
+
+  {
+    title: "Photovoltaïque & optimisation énergétique (partenaires) Marseille",
+    slug: "photovoltaïque-marseille",
+    location: "Maisons individuelles, toitures, bâtiments professionnels Marseille",
+    description:
+      "Études et installations photovoltaïques en partenariat : panneaux, onduleurs, stockage et optimisation de la consommation.",
+    keywords: "photovoltaïque Marseille, panneaux solaires Marseille, optimisation énergie Marseille",
+    image: "/images/photovoltaïque-marseille.webp",
+    benefits: [
+      "Audit énergétique personnalisé",
+      "Solutions clés en main (panneaux + stockage)",
+      "Accompagnement aides & subventions",
+      "Partenaires installateurs qualifiés"
+    ],
+    serviceBenefitsDescription1:
+      "Nous réalisons des audits de consommation puis proposons des solutions photovoltaïques adaptées au bâti et à la production potentielle. Les installations sont réalisées avec des partenaires qualifiés pour garantir performance et conformité.",
+    serviceBenefitsDescription2:
+      "En complément de l’installation, nous optimisons la consommation via gestion intelligente et stockage pour maximiser l’autoconsommation et réduire la facture énergétique sur le long terme."
+  },
+
+  {
+    title: "Interventions pour commerces & locaux professionnels à Marseille",
+    slug: "interventions-commerces-marseille",
+    location: "Zones commerciales, restaurants, bureaux, hôtels Marseille",
+    description:
+      "Maintenance, mise aux normes, éclairage professionnel et dépannage rapide pour entreprises et commerces marseillais.",
+    keywords: "électricien commerce Marseille, maintenance pro Marseille, éclairage professionnel Marseille",
+    image: "/images/electricien-commerce-marseille.webp",
+    benefits: [
+      "Intervention discrète pour limiter l'arrêt d'activité",
+      "Solutions sur mesure pour enseignes & hôtels",
+      "Respect des normes ERP et sécurité",
+      "Devis et planning adaptés aux horaires"
+    ],
+    serviceBenefitsDescription1:
+      "Nous accompagnons les professionnels (restaurants, boutiques, bureaux, hôtels) pour la maintenance, la mise en conformité et l'installation d'éclairages ou systèmes techniques. Nos équipes interviennent discrètement pour limiter l'impact sur l'exploitation.",
+    serviceBenefitsDescription2:
+      "Chaque projet pro est étudié pour respecter les contraintes d'exploitation : intervention sur créneaux adaptés, respect des normes ERP, et proposition de systèmes économes et durables."
+  },
+
+  {
+    title: "Mise en conformité & travaux pour copropriétés Marseille",
+    slug: "mise-en-conformite-copropriete-marseille",
+    location: "Immeubles, copropriétés et résidences Marseille",
+    description:
+      "Audits, travaux et remises aux normes pour parties communes : éclairage, tableaux, mise à la terre et sécurité incendie.",
+    keywords: "copropriété électricité Marseille, mise en conformité copropriété Marseille, syndic Marseille",
+    image: "/images/copropriete-marseille.webp",
+    benefits: [
+      "Gestion complète du chantier pour copropriété",
+      "Coordination avec syndics et conseils syndicaux",
+      "Planning adapté et communication claire",
+      "Attestations et rapports fournis"
+    ],
+    serviceBenefitsDescription1:
+      "Les travaux en copropriété demandent une coordination précise et une relation claire avec le syndic. Nous prenons en charge l'audit, la planification, la réalisation et la réception des travaux, en respectant les obligations légales et la sécurité des parties communes.",
+    serviceBenefitsDescription2:
+      "Notre approche inclut la remise d’un dossier technique et l’accompagnement lors des réunions de copropriété, avec des propositions financières et un calendrier lisible pour les copropriétaires."
   }
 ];
