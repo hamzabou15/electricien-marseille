@@ -9,7 +9,7 @@ import { IoNewspaperOutline } from "react-icons/io5";
 
 const CTA: React.FC = () => {
   return (
-    <div className="fixed right-6 bottom-40 z-50 flex flex-col items-end gap-4 max-md:right-4 max-md:left-4 max-md:bottom-4">
+    <div className="fixed right-6 bottom-20 z-50 flex flex-col items-end gap-4 max-md:right-4 max-md:left-4 max-md:bottom-4">
       {/* Téléphone flottant */}
       <Button
         asChild
