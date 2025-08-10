@@ -30,12 +30,12 @@ const Header: React.FC = () => {
           {/* Logo */}
           <Link href="/" aria-label="Accueil">
             <Image
-              src="/images/logo-electricien-aixenprovences.webp"
+              src="/images/logo-electricien-marseille.svg"
               alt="Logo Électricien"
               width={160}
               height={50}
               priority
-              className="h-[64px] object-contain"
+              className="w-[200px] object-contain"
             />
           </Link>
 
@@ -143,7 +143,7 @@ const Header: React.FC = () => {
       >
         <div className="px-6 py-6 flex items-center justify-between border-b border-[#f1f5f9]">
           <Link href="/" onClick={() => setMobileOpen(false)} aria-label="Accueil">
-            <Image src="/images/logo-electricien-aixenprovences.webp" alt="Logo" width={150} height={40} />
+            <Image src="/images/logo-electricien-marseille.svg" alt="Logo" width={150} height={40} />
           </Link>
           <button onClick={() => setMobileOpen(false)} className="text-xl text-[#1D3557]">
             <HiX />
